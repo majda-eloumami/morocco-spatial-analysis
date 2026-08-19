@@ -34,10 +34,13 @@ if IN_COLAB:
     OUTPUTS_DIR   = "/content/"
 else:
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+    RAW_DIR       = os.path.join(BASE_DIR, "data", "raw")
     PROCESSED_DIR = os.path.join(BASE_DIR, "data", "processed")
     FIGURES_DIR   = os.path.join(BASE_DIR, "figures")
     OUTPUTS_DIR   = os.path.join(BASE_DIR, "outputs")
-    for d in [FIGURES_DIR, OUTPUTS_DIR]:
+
+    for d in [PROCESSED_DIR, FIGURES_DIR, OUTPUTS_DIR]:
         os.makedirs(d, exist_ok=True)
 
 print(f"Environment : {'Google Colab' if IN_COLAB else 'Local'}")
@@ -123,7 +126,7 @@ def sig_stars(p):
 
 print("\n=== Loading Data ===")
 
-geojson_path = os.path.join(PROCESSED_DIR, "FINAL_MOROCCO_2024.geojson")
+geojson_path = os.path.join(RAW_DIR, "FINAL_MOROCCO_2024.geojson")
 df = gpd.read_file(geojson_path)
 
 print(f"✓ GeoJSON loaded : {len(df):,} communes, {df.shape[1]} columns")
