@@ -1,0 +1,9 @@
+Variable,SLX_indirect,SLX_indirect_sig,FracSLX_indirect,FracSLX_indirect_sig
+illiteracy,0.0004,,0.0008,
+secondary_edu,0.0005,,0.0009,
+higher_edu,-0.0024,*,-0.0022,*
+unemployment,0.0002,,0.0002,
+urban,0.0254,*,0.0232,*
+household_size,0.0021,,0.003,
+working_age_pop,0.005,***,0.0047,***
+married_pct,0.0003,,-0.0002,

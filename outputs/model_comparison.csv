@@ -1,0 +1,5 @@
+Model,N,R2_or_PseudoR2,Adj_R2_or_NA,AIC,LLF,Moran_I_resid,Moran_p,BP_p,SE_type,Spatial_lags_X
+OLS,1499,0.4858,0.483,-4104.41,2061.205,0.2439,0.0,0.0,HAC (KP bandwidth),No
+Fractional Logit,1499,0.0163,—,1350.902,-666.451,0.2482,0.0,0.0,HC1,No
+SLX,1499,0.4974,0.492,-4122.744,2078.372,0.2463,0.0,0.0,HAC (KP bandwidth),Yes
+Fractional Logit SLX,1499,0.0167,—,1366.44,-666.22,0.2489,0.0,0.0,HC1,Yes

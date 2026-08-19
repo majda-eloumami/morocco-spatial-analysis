@@ -1,0 +1,9 @@
+Variable,Direct,Direct_sig,Indirect (WX),Indirect_sig,Total
+illiteracy,-0.0014,**,0.0004,,-0.001
+secondary_edu,-0.0092,***,0.0005,,-0.0087
+higher_edu,-0.0059,***,-0.0024,*,-0.0083
+unemployment,0.0004,**,0.0002,,0.0006
+urban,-0.0063,,0.0254,*,0.0191
+household_size,0.0206,***,0.0021,,0.0227
+working_age_pop,0.0065,***,0.005,***,0.0115
+married_pct,0.0051,***,0.0003,,0.0054

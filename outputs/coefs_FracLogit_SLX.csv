@@ -1,0 +1,9 @@
+Variable,Direct_APE,Direct_p,Direct_sig,Indirect_APE,Indirect_p,Indirect_sig,Total_APE
+illiteracy,-0.0016,0.0059,***,0.0008,0.2551,,-0.0009
+secondary_edu,-0.0098,0.0,***,0.0009,0.5961,,-0.0088
+higher_edu,-0.0061,0.0,***,-0.0022,0.0928,*,-0.0083
+unemployment,0.0004,0.0118,**,0.0002,0.5231,,0.0006
+urban,-0.0054,0.403,,0.0232,0.0944,*,0.0179
+household_size,0.0185,0.0063,***,0.003,0.6768,,0.0215
+working_age_pop,0.0076,0.0,***,0.0047,0.0038,***,0.0123
+married_pct,0.0054,0.0,***,-0.0002,0.8597,,0.0052

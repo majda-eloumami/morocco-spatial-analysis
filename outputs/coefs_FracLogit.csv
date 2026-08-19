@@ -1,0 +1,10 @@
+Variable,Coefficient,Std_Error,p_value,sig
+const,-3.289542,0.312126,0.0,***
+illiteracy,-0.005839,0.001704,0.000612,***
+secondary_edu,-0.038662,0.003768,0.0,***
+higher_edu,-0.029578,0.003403,0.0,***
+unemployment,0.001837,0.000642,0.004227,***
+urban,-0.022518,0.024541,0.358842,
+household_size,0.075313,0.014248,0.0,***
+working_age_pop,0.043917,0.004605,0.0,***
+married_pct,0.022842,0.002474,0.0,***

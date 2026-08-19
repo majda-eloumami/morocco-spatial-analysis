@@ -1,0 +1,9 @@
+Variable,OLS_coef,OLS_sig,FracLogit_APE,FracLogit_sig,SLX_direct,SLX_direct_sig,FracSLX_direct,FracSLX_direct_sig
+illiteracy,-0.0013,***,-0.0014,***,-0.0014,**,-0.0016,***
+secondary_edu,-0.0088,***,-0.0093,***,-0.0092,***,-0.0098,***
+higher_edu,-0.007,***,-0.0071,***,-0.0059,***,-0.0061,***
+unemployment,0.0004,***,0.0004,***,0.0004,**,0.0004,**
+urban,-0.0069,,-0.0054,,-0.0063,,-0.0054,
+household_size,0.0199,***,0.0181,***,0.0206,***,0.0185,***
+working_age_pop,0.0096,***,0.0106,***,0.0065,***,0.0076,***
+married_pct,0.0054,***,0.0055,***,0.0051,***,0.0054,***

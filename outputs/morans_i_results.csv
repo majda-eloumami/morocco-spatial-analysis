@@ -1,0 +1,9 @@
+Variable,Moran_I,Expected_I,Z_score,P_value,Sig
+Activity Gap (pp),0.3513,-0.0007,22.6752,0.0,***
+Illiteracy Rate (%),0.4786,-0.0007,30.8737,0.0,***
+Secondary Education (%),0.4473,-0.0007,28.8581,0.0,***
+Higher Education (%),0.3333,-0.0007,21.5168,0.0,***
+Unemployment Rate (%),0.2804,-0.0007,18.1082,0.0,***
+Household Size,0.6906,-0.0007,44.5313,0.0,***
+Working-Age Pop. Share (%),0.6521,-0.0007,42.0558,0.0,***
+Married Pop. Share (%),0.4831,-0.0007,31.167,0.0,***
