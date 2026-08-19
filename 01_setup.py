@@ -33,7 +33,7 @@ if IN_COLAB:
     FIGURES_DIR   = "/content/"
     OUTPUTS_DIR   = "/content/"
 else:
-    BASE_DIR      = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
     PROCESSED_DIR = os.path.join(BASE_DIR, "data", "processed")
     FIGURES_DIR   = os.path.join(BASE_DIR, "figures")
     OUTPUTS_DIR   = os.path.join(BASE_DIR, "outputs")
